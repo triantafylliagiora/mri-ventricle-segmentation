@@ -1,0 +1,22 @@
+# Large data files – obtain via download instructions in README
+IXI Dataset/
+data/raw/*.nii.gz
+data/preprocessed/*.nii.gz
+
+# Keep folder structure in git
+!data/raw/.gitkeep
+!data/preprocessed/.gitkeep
+!masks/manual/.gitkeep
+!masks/auto/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
