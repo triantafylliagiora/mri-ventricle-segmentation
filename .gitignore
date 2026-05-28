@@ -1,22 +1,18 @@
-# Large data files – obtain via download instructions in README
-IXI Dataset/
-data/raw/*.nii.gz
-data/preprocessed/*.nii.gz
-
-# Keep folder structure in git
-!data/raw/.gitkeep
-!data/preprocessed/.gitkeep
-!masks/manual/.gitkeep
-!masks/auto/.gitkeep
-
 # Python
-__pycache__/
-*.py[cod]
 .venv/
-*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
 
 # Jupyter
 .ipynb_checkpoints/
+*_exec.ipynb
+
+# Large dataset files (not committed — download via extract_subjects.py)
+IXI Dataset/
+data/preprocessed/
+masks/auto/
 
 # macOS
 .DS_Store
+**/.DS_Store
