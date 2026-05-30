@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*_exec.ipynb
+
+# Huge raw dataset archives (27 GB of .tar — download via extract_subjects.py)
+IXI Dataset/
+
+# Raw and preprocessed MRI volumes — too large for git, download via extract_subjects.py
+data/raw/*.nii.gz
+data/preprocessed/*.nii.gz
+
+# Uncompressed manual-segmentation source (redundant: gzipped masks are in masks/manual/)
+data/manual_segmentation/
+
+# Intermediate / experimental mask folders — not part of the final submission
+masks/auto_blob/
+masks/totalsegmentator/
+
+# macOS
+.DS_Store
+**/.DS_Store
