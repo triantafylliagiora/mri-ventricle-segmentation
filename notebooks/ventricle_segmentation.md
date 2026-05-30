@@ -798,6 +798,12 @@ if records:
 **Data**
 - IXI Dataset — Brain Development. https://brain-development.org/ixi-dataset/ (CC BY-SA 3.0).
 
+**Course material (MSLS-CO4, ZHAW — N. Juchler; F. Musio)**
+- *Image processing — Common tasks in medicine* (Block 6-02): segmentation framed as a structure-extraction task (slide 14).
+- *Tools for manual image segmentation* (Block 6-03): ITK-SNAP for interactive annotation of 3-D medical images, NIfTI/DICOM support (slide 7).
+- *Image segmentation* (Block 6-04): classical, intensity-based **thresholding** (global/local) and the **limitations of classical approaches** — noise sensitivity, lack of context, manual tuning (slides 8–9).
+- *Evaluation metrics for image segmentation* (Block 6-05): **Dice** similarity coefficient (slide 4) and **Intersection-over-Union / Jaccard** index (slide 5).
+
 **Methods**
 - Otsu, N. (1979). *A threshold selection method from gray-level histograms.* IEEE Trans. Syst. Man Cybern., 9(1), 62–66.
 - Dice, L. R. (1945). *Measures of the amount of ecologic association between species.* Ecology, 26(3), 297–302.
