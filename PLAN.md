@@ -204,7 +204,7 @@ Visualize: overlay pred vs. GT on best/worst/median subject.
 | 4. Automated Segmentation | Pipeline code + step-by-step figure showing each stage |
 | 5. Evaluation | Dice/IoU/VolErr table, bar chart, qualitative overlay |
 | 6. Discussion | Strengths, failures (sulci leakage?), improvements (region growing), TotalSeg comparison |
-| Appendix | AI disclosure (Claude used for pipeline design and code help) |
+| Appendix | AI disclosure (generative AI used for pipeline design and code help) |
 
 ---
 

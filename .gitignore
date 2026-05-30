@@ -8,10 +8,11 @@ __pycache__/
 .ipynb_checkpoints/
 *_exec.ipynb
 
-# Large dataset files (not committed — download via extract_subjects.py)
+# Huge raw dataset archives (27 GB of .tar — download via extract_subjects.py)
 IXI Dataset/
-data/preprocessed/
-masks/auto/
+
+# Uncompressed manual-segmentation source (redundant: gzipped masks are in masks/manual/)
+data/manual_segmentation/
 
 # macOS
 .DS_Store
